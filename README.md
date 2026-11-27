@@ -16,7 +16,7 @@ Based in Cheshire, UK. Open to AI engineering, AI enablement and contract work.
 
 | Project | What it shows |
 |---|---|
-| [arris](https://github.com/SammyJ3000/arris) | An offline first job tracker for a joinery workshop, in progress. React, TypeScript, Supabase and PowerSync, with unit and Playwright tests, built in staged briefs and reports. |
+| [arris](https://github.com/SammyJ3000/arris) | An offline first job tracker for a joinery workshop, in progress. React, TypeScript, Supabase and PowerSync, with unit and Playwright tests, built in staged briefs and reports. [Live demo](https://arris-gamma.vercel.app). |
 | [ai-running-coach](https://github.com/SammyJ3000/ai-running-coach) | Claude writes the training plan, fixed safety rules in code check every session, and an eval harness tests the coach. Running form measured from phone video with MediaPipe. |
 | [metronest-triage-agent](https://github.com/SammyJ3000/metronest-triage-agent) | Turns a tenant's repair message into a work order. Strict JSON schema output, no tools so the model can't act on its own, and a rules fallback when the model fails. |
 | [wahey](https://github.com/SammyJ3000/wahey) | My own Whoop style recovery app. Apple Health data through an iPhone Shortcut, and a Claude coach that only remembers things once you approve them. |
