@@ -4,7 +4,7 @@ I build AI agents and apps that solve real business problems. I work in Claude C
 
 Based in Cheshire, UK. Open to AI engineering, AI enablement and contract work.
 
-**[Website](https://samjordanco.com)** · **[CV](https://sam-jordan-cv.vercel.app)** · **[Download CV (PDF)](https://sam-jordan-cv.vercel.app/Sam-Jordan-CV.pdf)** · contact@samjordanco.com
+**[Website](https://samjordanco.com)** · **[CV](https://sam-jordan-cv.vercel.app)** · **[Download CV (PDF)](https://sam-jordan-cv.vercel.app/Sam-Jordan-CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/samjordanai)** · **[contact@samjordanco.com](mailto:contact@samjordanco.com)**
 
 ## What I build
 
@@ -36,4 +36,4 @@ Python through Harvard's CS50, then SQL, FastAPI, Postgres, RAG and MCP.
 
 ## Contact
 
-[Website](https://samjordanco.com) · [CV](https://sam-jordan-cv.vercel.app) · [Download CV (PDF)](https://sam-jordan-cv.vercel.app/Sam-Jordan-CV.pdf) · contact@samjordanco.com · [YouTube: I built my own Whoop](https://youtu.be/YKrMGia0X2Y)
+[Website](https://samjordanco.com) · [CV](https://sam-jordan-cv.vercel.app) · [Download CV (PDF)](https://sam-jordan-cv.vercel.app/Sam-Jordan-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/samjordanai) · [contact@samjordanco.com](mailto:contact@samjordanco.com) · [YouTube: I built my own Whoop](https://youtu.be/YKrMGia0X2Y)
