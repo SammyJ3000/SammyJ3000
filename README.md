@@ -16,11 +16,12 @@ Based in Cheshire, UK. Open to AI engineering, AI enablement and contract work.
 
 | Project | What it shows |
 |---|---|
-| [joinery-app](https://github.com/SammyJ3000/joinery-app) | An offline first job tracker for a joinery workshop. React, TypeScript, Supabase and PowerSync, with unit and Playwright tests, built in staged briefs and reports. |
+| [arris](https://github.com/SammyJ3000/arris) | An offline first job tracker for a joinery workshop, in progress. React, TypeScript, Supabase and PowerSync, with unit and Playwright tests, built in staged briefs and reports. |
 | [ai-running-coach](https://github.com/SammyJ3000/ai-running-coach) | Claude writes the training plan, fixed safety rules in code check every session, and an eval harness tests the coach. Running form measured from phone video with MediaPipe. |
 | [metronest-triage-agent](https://github.com/SammyJ3000/metronest-triage-agent) | Turns a tenant's repair message into a work order. Strict JSON schema output, no tools so the model can't act on its own, and a rules fallback when the model fails. |
-| [own-whoop](https://github.com/SammyJ3000/own-whoop) | My own recovery app. Apple Health data through an iPhone Shortcut, and a Claude coach that only remembers things once you approve them. |
-| [contract-role-finder](https://github.com/SammyJ3000/contract-role-finder) | A scheduled agent that searches six job boards every morning, filters with plain rules, and makes one Claude call to judge what's left. |
+| [wahey](https://github.com/SammyJ3000/wahey) | My own Whoop style recovery app. Apple Health data through an iPhone Shortcut, and a Claude coach that only remembers things once you approve them. |
+
+These repos were published from private working copies that held personal data, so their earlier history is not included.
 
 ## Client work
 
@@ -30,9 +31,9 @@ Based in Cheshire, UK. Open to AI engineering, AI enablement and contract work.
 
 Every project follows the same split: written procedures that say what should happen, an agent that decides what to run, and deterministic scripts that do the repeatable work. Mistakes get logged and fixed in the procedure, so they don't come back.
 
-## Learning now
+## Going deeper
 
-Python through Harvard's CS50, then SQL, FastAPI, Postgres, RAG and MCP.
+Python through Harvard's CS50, then FastAPI, Postgres, RAG and MCP.
 
 ## Contact
 
